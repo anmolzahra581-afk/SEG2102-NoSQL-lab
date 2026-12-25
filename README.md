@@ -15,3 +15,4 @@ py -3.13 make_chart.py
 ## Results
 - Anomaly detection: Precision = 0.667, Recall = 0.667, F1 = 0.667, 450 remaining documents (`outputs/metrics_log.csv`, `outputs/fig_anomaly_windows.png`).
 - Recovery drill: `mongorestore --drop` restored 450 documents (0 failures) in RTO = 0.6916062 s (691.6062 ms) from a post-burst `dump_baseline` snapshot.
+- Note: The `dump_baseline/` BSON backup directory is kept local and omitted from this repository.
